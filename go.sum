@@ -46,6 +46,8 @@ github.com/odvcencio/corkscrewdb v0.2.0 h1:D4M0z1ieIqWLlhsnQbI5aU0Ed1EiV1P0WZt6J
 github.com/odvcencio/corkscrewdb v0.2.0/go.mod h1:vFCTXziHnHyS3ewGW6rnw9KwTUtWtNHyIDFLK29hn7Q=
 github.com/odvcencio/gotreesitter v0.47.0 h1:M4n0d9JPqHUGeZubI8Rzd21cxKqCwA33ULSqoFFznGc=
 github.com/odvcencio/gotreesitter v0.47.0/go.mod h1:hBVkghd0paaYAVwd2087vfwdeU984bQbMo9LvpE0moo=
+github.com/odvcencio/gotreesitter v1.0.0-rc.2 h1:0UJ4pMqCGJSkjx3tb+bpr/HscrFGmWzyl02CESoVv3s=
+github.com/odvcencio/gotreesitter v1.0.0-rc.2/go.mod h1:hBVkghd0paaYAVwd2087vfwdeU984bQbMo9LvpE0moo=
 github.com/odvcencio/turboquant v0.1.3 h1:ec4FowLEwU2us/TderujmxI9nxMbFaLJTsPaa/TRs3o=
 github.com/odvcencio/turboquant v0.1.3/go.mod h1:ty5h3EkX85p64iBnvWzUGvDuRr6kplOcCE2KBZLtAf8=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
@@ -100,6 +102,8 @@ m31labs.dev/gosx v0.29.4 h1:UlCQy+0KxsMbbBDcmjN8byXm7yMRbAEUbUYlpLDg2PY=
 m31labs.dev/gosx v0.29.4/go.mod h1:y6N9bCt03T9NFfWtCYqEOJWZEGgoS3dK1VdcNfPj944=
 m31labs.dev/mdpp v0.5.0 h1:6QjhN+sbBIuRTBJJgG/GQOn/jgxlwcQku40rvrIyhlI=
 m31labs.dev/mdpp v0.5.0/go.mod h1:UJEpZu+H/vrDqXOB+OgDRyQsMNXRUVs5DAbAt3JM+G4=
+m31labs.dev/mdpp v0.6.0 h1:v8/EoLgH/tHdcYy9HMpkQxEIkUvoqNxgjD1GnIkw+6k=
+m31labs.dev/mdpp v0.6.0/go.mod h1:FCBjy2nwfJQJDy95XhykiP5eQIfA3H55QgwpdFNojJI=
 m31labs.dev/mll v0.1.0 h1:NQW/QlIVr0mnOUr0xNH4SHsgAiPH82KyY7XlQNHcABQ=
 m31labs.dev/mll v0.1.0/go.mod h1:7NwSeLhUULCN4Ylcdm9ICzJsAlZWvqH0l0RYkuxTd6w=
 m31labs.dev/prism v0.1.3 h1:mRtbGQ0Ost7fkeGpmnDRu8OLtcwQd8lY9mk8zObcNpU=
