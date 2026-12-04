@@ -9,7 +9,7 @@ require (
 	golang.org/x/sys v0.47.0
 	gopkg.in/yaml.v3 v3.0.1
 	m31labs.dev/gosx v0.29.4
-	m31labs.dev/mdpp v0.6.0
+	m31labs.dev/mdpp v0.6.2
 	modernc.org/sqlite v1.34.5
 )
 
